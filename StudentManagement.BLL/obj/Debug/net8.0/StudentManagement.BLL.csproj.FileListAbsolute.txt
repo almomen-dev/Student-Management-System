@@ -1,0 +1,17 @@
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\bin\Debug\net8.0\StudentManagement.BLL.deps.json
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\bin\Debug\net8.0\StudentManagement.BLL.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\bin\Debug\net8.0\StudentManagement.BLL.pdb
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\bin\Debug\net8.0\StudentManagement.DAL.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\bin\Debug\net8.0\StudentManagement.Model.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\bin\Debug\net8.0\StudentManagement.DAL.pdb
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\bin\Debug\net8.0\StudentManagement.Model.pdb
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\StudentManagement.BLL.csproj.AssemblyReference.cache
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\StudentManagement.BLL.GeneratedMSBuildEditorConfig.editorconfig
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\StudentManagement.BLL.AssemblyInfoInputs.cache
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\StudentManagement.BLL.AssemblyInfo.cs
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\StudentManagement.BLL.csproj.CoreCompileInputs.cache
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\StudentM.6D2CE085.Up2Date
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\StudentManagement.BLL.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\refint\StudentManagement.BLL.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\StudentManagement.BLL.pdb
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.BLL\obj\Debug\net8.0\ref\StudentManagement.BLL.dll

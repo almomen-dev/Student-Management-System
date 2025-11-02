@@ -1,0 +1,17 @@
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\bin\Debug\net8.0\StudentManagement.DAL.deps.json
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\bin\Debug\net8.0\StudentManagement.DAL.runtimeconfig.json
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\bin\Debug\net8.0\StudentManagement.DAL.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\bin\Debug\net8.0\StudentManagement.DAL.pdb
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\bin\Debug\net8.0\StudentManagement.Model.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\bin\Debug\net8.0\StudentManagement.Model.pdb
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\StudentManagement.DAL.csproj.AssemblyReference.cache
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\StudentManagement.DAL.GeneratedMSBuildEditorConfig.editorconfig
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\StudentManagement.DAL.AssemblyInfoInputs.cache
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\StudentManagement.DAL.AssemblyInfo.cs
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\StudentManagement.DAL.csproj.CoreCompileInputs.cache
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\StudentM.05F01CCF.Up2Date
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\StudentManagement.DAL.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\refint\StudentManagement.DAL.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\StudentManagement.DAL.pdb
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\StudentManagement.DAL.genruntimeconfig.cache
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.DAL\obj\Debug\net8.0\ref\StudentManagement.DAL.dll

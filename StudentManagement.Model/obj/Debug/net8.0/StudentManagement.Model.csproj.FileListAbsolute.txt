@@ -1,0 +1,12 @@
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\bin\Debug\net8.0\StudentManagement.Model.deps.json
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\bin\Debug\net8.0\StudentManagement.Model.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\bin\Debug\net8.0\StudentManagement.Model.pdb
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.GeneratedMSBuildEditorConfig.editorconfig
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.AssemblyInfoInputs.cache
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.AssemblyInfo.cs
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.csproj.CoreCompileInputs.cache
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\obj\Debug\net8.0\refint\StudentManagement.Model.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.pdb
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\obj\Debug\net8.0\ref\StudentManagement.Model.dll
+G:\ASP.NET Core\MVC\StudentManagement\StudentManagement.Model\obj\Debug\net8.0\StudentManagement.Model.csproj.AssemblyReference.cache
